@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "primeiroapp",
-    "slug": "primeiroapp",
+    "name": "primeiroapp-RN",
+    "slug": "primeiroapp-rn",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",

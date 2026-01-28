@@ -1,0 +1,29 @@
+
+import { View, Text, TouchableOpacity, Alert, StyleSheet } from 'react-native';
+import { Link, router } from 'expo-router';
+
+export default function PerfilScreen() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>Minha tela Perfil! 👤</Text>
+      <TouchableOpacity
+        onPress={() => Alert.alert("Perfil", "Aqui vão suas infos!")}
+        style={styles.botao}
+      >
+        <Text style={styles.botaoTexto}>Editar perfil</Text>
+      </TouchableOpacity>
+      <Link href="/" asChild>
+        <TouchableOpacity style={styles.botao}>
+          <Text style={styles.botaoTexto}>← Voltar Home</Text>
+        </TouchableOpacity>
+      </Link>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: 20, backgroundColor: '#f0f0f0' },
+  title: { fontSize: 28, fontWeight: 'bold', marginBottom: 30, color: '#333' },
+  botao: { backgroundColor: '#007AFF', paddingHorizontal: 30, paddingVertical: 15, borderRadius: 10, marginVertical: 10 },
+  botaoTexto: { color: 'white', fontWeight: 'bold', fontSize: 16 },
+});
